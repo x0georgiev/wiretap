@@ -1,5 +1,9 @@
 # Wiretap
 
+<p>
+  <img src="assets/wiretap.svg" alt="Wiretap logo" width="400">
+</p>
+
 Record phone calls on demand, using the normal phone app on your iPhone.
 
 iOS does not let apps record calls, and Apple's own call recording is not
