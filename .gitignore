@@ -1,0 +1,10 @@
+# Private data
+.env
+recordings/
+
+# Python
+.venv/
+__pycache__/
+.ruff_cache/
+
+.DS_Store
